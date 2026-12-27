@@ -174,7 +174,7 @@ Il est recommandé de maintenir un contrôle complémentaire pour les situations
 |---|---|---|
 | Notebook d'analyse | Préparation des données, analyses statistiques, modélisation et comparaison des performances | [Consulter le notebook](./Livrables/01-Analyse/Hamidouche_Imane_1_Notebook_analyse_102026.ipynb) |
 | Notebook d'application | Application du modèle de classification | [Consulter le notebook](./Livrables/02-Application/Hamidouche_Imane_2_script_application_102026.ipynb) |
-| Présentation | Synthèse de la démarche, des résultats et du choix du modèle | [Télécharger la présentation](./Livrables/Hamidouche_Imane_3_presentation_102026.pptx) |
+| Présentation | Synthèse de la démarche, des résultats et du choix du modèle | [Consulter le PDF](./Livrables/Hamidouche_Imane_3_presentation_102026.pdf) |
 
 ### Fichiers complémentaires
 
